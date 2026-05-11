@@ -1,0 +1,33 @@
+# Layered Data Hygiene System — .gitignore
+
+# Virtual environments
+.venv/
+.venv312/
+venv/
+
+# Environment / secrets — NEVER commit these
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ML model artifacts
+*.joblib
+*.pkl
+*.pickle
+
+# Local data store
+storage.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
